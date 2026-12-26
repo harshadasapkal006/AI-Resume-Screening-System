@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+resume.txt
+resume1.txt
+Resume_Report.pdf
+.env

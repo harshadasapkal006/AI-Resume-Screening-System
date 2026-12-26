@@ -1,0 +1,9 @@
+
+streamlit
+python-docx
+PyPDF2
+chardet
+fpdf
+matplotlib
+requests
+nltk
